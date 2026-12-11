@@ -6,6 +6,20 @@ This repository contains notes from the courses and certification material I've 
 
 ---
 
+## 🌐 Interactive Study Hub
+
+**[Open the WGU Cybersecurity Study Hub](https://cpenas94.github.io/WGU/)** — a GitHub Pages homepage with three browser-based practice quizzes.
+
+| Quiz | Questions | What it offers | Launch |
+|---|---:|---|---|
+| [CySA+ CS0-003](Comptia%20CySA%2B%20003-004/Practice%20Quiz/) | 50 original questions | Four domains, explanations, missed/unseen practice, autosave | [Start CySA+](https://cpenas94.github.io/WGU/Comptia%20CySA%2B%20003-004/Practice%20Quiz/) |
+| [D320 — Cloud Security](D320%20Managing%20Cloud%20Security%20CCSP/quiz-autosave/) | 117 questions from credited external source | 20/40/117-question sessions, flagged questions, resume and review | [Start D320](https://cpenas94.github.io/WGU/D320%20Managing%20Cloud%20Security%20CCSP/quiz-autosave/) |
+| [D332 — PenTest+](D332%20Penetration%20Testing%20and%20Vulnerability%20Analysis/Practice%20Quiz/) | 262 extracted third-party questions | Random, sequential, missed/unseen modes, local score history | [Start D332](https://cpenas94.github.io/WGU/D332%20Penetration%20Testing%20and%20Vulnerability%20Analysis/Practice%20Quiz/) |
+
+The quizzes are static HTML/JavaScript applications. Study history is stored **in your browser**, not in GitHub or an online account, and does not sync between devices. D320 loads a pinned historical question-bank revision over the internet; CySA+ and D332 include their questions in their HTML and can run offline.
+
+---
+
 ## 📖 Course Directories
 
 - [D320 — Managing Cloud Security (CCSP)](D320%20Managing%20Cloud%20Security%20CCSP/)
@@ -52,17 +66,18 @@ Certification-heavy courses may have their notes organized according to the offi
 ## 📂 Organization
 
 ```text
-WGU-BSCIA/
-│
-├── Course-Name/
-│   ├── README.md
-│   └── Notes/
-│
-├── Course-Name/
-│   ├── README.md
-│   └── Notes/
-│
-└── README.md
+WGU/
+├── index.html                           # GitHub Pages study hub
+├── README.md
+├── Comptia CySA+ 003-004/
+│   ├── Domain_*.md                      # Objective-focused study notes
+│   └── Practice Quiz/index.html
+├── D320 Managing Cloud Security CCSP/
+│   ├── notes/                           # Organized cloud security notes
+│   └── quiz-autosave/index.html
+└── D332 Penetration Testing and Vulnerability Analysis/
+    ├── notes/                           # Domain-specific PenTest+ PDFs
+    └── Practice Quiz/index.html
 ```
 
 Each course folder may contain study guides, key concepts, commands, exam objectives, and other useful reference material.
@@ -83,7 +98,7 @@ These are **personal study notes** created while completing the WGU B.S. Cyberse
 
 This repository is not affiliated with or endorsed by **Western Governors University, CompTIA, ISC2, or any other certification provider**.
 
-No exam dumps, assessment answers, or proprietary testing material are included.
+The quizzes are **unofficial study aids**, not verified exam-content sources. The CySA+ questions are independently written; D320 credits and loads a third-party bank; D332 includes text extracted from a user-supplied third-party practice-question PDF. No claim is made that the third-party questions are authorized for redistribution or are actual certification-exam questions. For source licensing concerns, refer to each quiz README.
 
 ---
 
