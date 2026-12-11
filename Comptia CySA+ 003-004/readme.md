@@ -8,6 +8,16 @@ The goal is to provide a centralized reference for reviewing the major concepts,
 
 ---
 
+## 🧪 Interactive Practice Quiz
+
+**[Launch the 50-question CySA+ quiz](https://cpenas94.github.io/WGU/Comptia%20CySA%2B%20003-004/Practice%20Quiz/)** · [View quiz source and instructions](Practice%20Quiz/)
+
+This independently written CS0-003 practice tool is informed by the study notes in this directory. It includes four-domain filtering, random and ordered sessions, missed/unseen practice, answer explanations, 10/20/30/50-question sessions, and locally saved progress. It is unofficial and not a substitute for the official exam objectives.
+
+[← Study Hub](https://cpenas94.github.io/WGU/)
+
+---
+
 ## 📚 Exam Domains
 
 The CompTIA CySA+ CS0-003 exam is divided into four primary domains:
