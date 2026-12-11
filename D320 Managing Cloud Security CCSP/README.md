@@ -27,7 +27,9 @@ Each file includes topic headings, a contents list, previous/next navigation, an
 
 ## Autosave Practice Quiz
 
-- [D320 Quiz Autosave Tool](quiz-autosave/) — AI-assisted companion for the external WGUEXAMS quiz, with saved progress, 20/40/117-question sessions, and answer review. See the linked folder for setup instructions and source attribution. The original question bank is not included.
+**[Launch the D320 quiz on GitHub Pages](https://cpenas94.github.io/WGU/D320%20Managing%20Cloud%20Security%20CCSP/quiz-autosave/)** · [View quiz README](quiz-autosave/) · [Study Hub](https://cpenas94.github.io/WGU/)
+
+An AI-assisted companion for the external WGUEXAMS practice quiz. It has 20/40/117-question sessions, saved progress, question flags, navigation and answer review. The question bank is **not stored in this repository**: the app loads a pinned historical WGUEXAMS revision with the compatible 117-question format. The official WGUEXAMS website may now use a different question structure.
 
 ## Practice Exams
 
