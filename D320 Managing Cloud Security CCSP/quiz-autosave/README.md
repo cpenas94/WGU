@@ -2,6 +2,8 @@
 
 A small, AI-assisted browser study tool created while preparing for **WGU D320: Managing Cloud Security**.
 
+**[Open the live D320 quiz](https://cpenas94.github.io/WGU/D320%20Managing%20Cloud%20Security%20CCSP/quiz-autosave/)** · [Study Hub](https://cpenas94.github.io/WGU/) · [Cloud Security notes](../)
+
 ## Why this exists
 
 The [WGUEXAMS Cloud Security practice quiz](https://wguexams.github.io/cloud-security/) does not retain an unfinished test across page reloads. This companion tool adds:
@@ -13,13 +15,13 @@ The [WGUEXAMS Cloud Security practice quiz](https://wguexams.github.io/cloud-sec
 
 ## How to use
 
-1. Download [index.html](index.html) (GitHub: **Raw** → Save As) and open it in Chrome.
-2. If the quiz cannot retrieve questions automatically, visit the [original practice quiz](https://wguexams.github.io/cloud-security/), press **Ctrl+S**, and save it as **Webpage, HTML Only**.
-3. Back in the autosave tool, use **Choose File** to select the downloaded original `index.html`.
-4. Choose a session length and begin. Answers are saved in the browser's `localStorage` after each selection.
-5. Reopen the same local HTML file and browser profile to resume.
+1. Open the [live quiz on GitHub Pages](https://cpenas94.github.io/WGU/D320%20Managing%20Cloud%20Security%20CCSP/quiz-autosave/), or download [index.html](index.html) to run it locally.
+2. The quiz automatically fetches the **pinned 117-question source revision** from WGUEXAMS. An internet connection is required when opening/reloading the quiz.
+3. Choose a 20-, 40-, or 117-question session. Answers save to the browser after each selection.
+4. Return using the same browser and website address (or same local file location) to resume.
+5. If loading fails, the **Choose File** option can import a *compatible historical 117-question-format* HTML copy; the latest original site may use a different format.
 
-**Note:** The question bank is **not included** in this repository. The app reads it from the original source at runtime or from a locally selected HTML file. Internet access is needed for automatic loading; browsers may block cross-origin requests from local files. A fresh question bank must be loaded each time the app opens. Avoid simultaneous tabs and private browsing for reliable progress saving.
+**Note:** The question bank is **not included** in this repository. The app reads it from a **pinned historical source revision** (WGUEXAMS commit `bcca625cff8673d8a053068010caeb780fede915`) or from a locally selected compatible HTML file. Internet access is needed for automatic loading; browsers may block cross-origin requests from local files. A fresh question bank must be loaded each time the app opens. Avoid simultaneous tabs and private browsing for reliable progress saving.
 
 ## Attribution and scope
 
@@ -30,6 +32,6 @@ The [WGUEXAMS Cloud Security practice quiz](https://wguexams.github.io/cloud-sec
 
 ## Known limitations
 
-- Questions depend on the upstream HTML structure and may stop loading if it changes.
+- The application is pinned to a compatible upstream source revision to avoid changes to the latest source format; the pinned URL must remain accessible. The latest WGUEXAMS HTML may not be compatible with the manual import.
 - Saved progress is browser/profile-specific and is not synced across devices.
 - The current version has not been comprehensively browser-tested.
